@@ -10,6 +10,9 @@
 /广告|优惠券|返利|招聘|裁员|股价|财报|融资|上市|IPO/i
 
 
+[WORD_GROUPS]
+
+
 # ───────────────────────────────────────────────────────────────
 [AI 新工具]
 /AI|LLM|GPT|Gemini|Claude|OpenAI|Anthropic|DeepSeek|Qwen|Llama/i
