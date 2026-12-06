@@ -9,6 +9,9 @@ name: Check In
 
 on:
   workflow_dispatch:
+  schedule:
+    # 自动签到：每 5 天跑一次（UTC 02:00 = 北京 10:00），留 2 天余量，保证 7 天试用期永不到期
+    - cron: "0 2 */5 * *"
 
 jobs:
   del_runs:
